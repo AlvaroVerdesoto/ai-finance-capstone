@@ -27,7 +27,7 @@ The full run takes about one minute on a laptop CPU. Seeds are fixed (`SEED = 42
 | `vix.csv` | CBOE VIX daily close | CBOE history, mirrored at github.com/datasets/finance-vix |
 | `rf.csv` | 3-month T-bill rate, % p.a. (FRED DTB3 based) | github.com/SteelCerberus/us-market-data |
 
-The notebook reads the frozen files. If a file is deleted, it is re-downloaded from the source above (SPY through `yfinance`). Results can then differ slightly, because Yahoo revises adjusted prices.
+The notebook reads the frozen files. If data/ is missing (as when the notebook is opened directly in Colab), it loads the same frozen files from this repository. Only if that fails does it re-download from the sources above (SPY through yfinance), and results can then differ slightly because Yahoo revises adjusted prices.
 
 ## Structure of the notebook
 
