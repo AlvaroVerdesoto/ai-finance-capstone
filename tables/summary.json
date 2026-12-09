@@ -1,0 +1,19 @@
+{
+  "sample_start": "1993-04-30",
+  "sample_end": "2025-12-31",
+  "test_start": "2005-01-03",
+  "n_test_days": 5283,
+  "xgb_best_params": {
+    "max_depth": 2,
+    "n_estimators": 100,
+    "min_child_weight": 50
+  },
+  "dm_xgb_vs_harx": [
+    -0.77,
+    0.442
+  ],
+  "dm_xgb_vs_har": [
+    -1.76,
+    0.078
+  ]
+}
